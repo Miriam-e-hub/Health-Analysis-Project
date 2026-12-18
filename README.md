@@ -3,15 +3,15 @@
 ## Table of Contents
 [Project Objective](#project-objective)
 
-[Questions (KPIs) the Dashboard Answers](questions-(kpis)-the-dashboard-answers)
+[Questions (KPIs) the Dashboard Answers](#questions-kpis-the-dashboard-answers)
 
-[Dashboard](dashboard)
+[Dashboard](#dashboard)
 
-[Process](process)
+[Process](#process)
 
-[Project Insights](project-insights)
+[Project Insights](#project-insights)
 
-[Conclusions](conclusions)
+[Conclusions](#conclusions)
 
 ## Project Objective 
 The objective of this project is to analyze cost of treatments by region, Health conditions of the different age groups, the outcome of health conditions by the different genders, treatment outcomes, the different treatment costs and other additional meaningful insights.
