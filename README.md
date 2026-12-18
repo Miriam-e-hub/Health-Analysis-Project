@@ -1,4 +1,18 @@
 # Health Patient Analysis - Power BI Project
+
+## Table of Contents
+[Project Objective](#project-objective)
+
+[Questions (KPIs) the Dashboard Answers](questions-(kpis)-the-dashboard-answers)
+
+[Dashboard](dashboard)
+
+[Process](process)
+
+[Project Insights](project-insights)
+
+[Conclusions](conclusions)
+
 ## Project Objective 
 The objective of this project is to analyze cost of treatments by region, Health conditions of the different age groups, the outcome of health conditions by the different genders, treatment outcomes, the different treatment costs and other additional meaningful insights.
 
@@ -17,8 +31,9 @@ This report was developed to answer the following key performance questions:
   ## Dashboard
   <img width="604" height="338" alt="Screenshot 2026-12-17 115406" src="https://github.com/user-attachments/assets/c0332f6e-a3c5-47a6-99c3-1bbca6776d7b" />
   <img width="602" height="334" alt="Screenshot 2026-12-17 115006" src="https://github.com/user-attachments/assets/64f7a4dc-c32b-4661-9948-49c33aecf27a" />
+  
   ## Dataset used
-<a href=""></a>
+<a href="https://github.com/Miriam-e-hub/Health-Analysis-Project/blob/main/Health_Dataset%20(1).csv">Power BI dataset</a>
 
 
 	
